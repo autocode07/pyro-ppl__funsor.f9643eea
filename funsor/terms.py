@@ -133,7 +133,8 @@ class Funsor(object):
         return self.output.dtype
 
     def __hash__(self):
-        return id(self)
+        """TODO: Implement this function"""
+        pass
 
     def __call__(self, *args, **kwargs):
         """
